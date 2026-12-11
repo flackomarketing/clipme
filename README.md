@@ -34,7 +34,6 @@ Kick and Twitch streamers who post shorts daily and don't have time to scrub a 5
 - Free Starter plan — $0, no card, 1 stream a month, ClipMe watermark (Pro removes it)
 - Pro — $29/month
 - Studio — $99/month
-- Founding membership — $297 one-time, not a subscription: https://clipme.com/founding
 - Full plan table and FAQ: https://clipme.com/pricing
 
 ## Product pages
