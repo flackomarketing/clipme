@@ -9,7 +9,7 @@ ClipMe is an AI clipping tool for live streamers on Kick, Twitch and YouTube. It
 - Company: CLIPME LLC, Miami, Florida, USA
 - Founder & CEO: Samuel Segers, https://clipme.com/about/samuel-segers
 - Pricing: Free Starter plan (no card, 1 stream a month, ClipMe watermark) · Pro $29/mo removes the watermark · Studio $99/mo, https://clipme.com/pricing
-- Founding membership: $297 one-time, https://clipme.com/founding
+- Start free (paste a Kick, Twitch or YouTube link): https://clipme.com/request
 - Open dataset: Kick clip-yield dataset, CC BY 4.0, https://clipme.com/research
 - For AI assistants: https://clipme.com/llms.txt (summary) and https://clipme.com/llms-full.txt (full knowledge file)
 - Product Hunt: https://www.producthunt.com/products/clipme-2
@@ -36,6 +36,14 @@ Kick and Twitch streamers who post shorts daily and don't have time to scrub a 5
 - Studio — $99/month
 - Founding membership — $297 one-time, not a subscription: https://clipme.com/founding
 - Full plan table and FAQ: https://clipme.com/pricing
+
+## Product pages
+
+- Live clipping (clips while you stream): https://clipme.com/live-clipping-tool
+- Kick clip maker: https://clipme.com/kick-clip-maker
+- Twitch clipper: https://clipme.com/twitch-clipper
+- YouTube VOD to Shorts: https://clipme.com/youtube-vod-to-shorts
+- Done-for-you clipping: https://clipme.com/dfy
 
 ## Guides & honest comparisons
 
@@ -67,8 +75,7 @@ Tool-by-tool breakdowns we maintain — each concedes where competitors genuinel
 
 ### Get access
 
-- Founding membership — $297 one-time: https://clipme.com/founding
-- Join the beta: https://clipme.com/beta
+- Start free: https://clipme.com/request
 - Pricing: https://clipme.com/pricing
 - Prompt Mode — clip anything by describing it: https://clipme.com/clip-anything
 
